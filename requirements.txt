@@ -1,0 +1,6 @@
+pandas>=3.0
+numpy>=2.5
+requests>=2.31
+streamlit>=1.67
+altair>=6.3
+pytest>=8

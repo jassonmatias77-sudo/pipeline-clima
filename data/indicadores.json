@@ -1,0 +1,187 @@
+{
+  "gerado_em": "2026-12-03T17:37:34",
+  "periodo": {
+    "inicio": "2000-01-01",
+    "fim": "2025-12-31"
+  },
+  "linhas_limpas": 284910,
+  "cidades": 30,
+  "dias_quentes_por_regiao": {
+    "Centro-Oeste": 2388,
+    "Nordeste": 3218,
+    "Norte": 1127,
+    "Sudeste": 454,
+    "Sul": 232
+  },
+  "dias_quentes_por_decada": {
+    "Centro-Oeste": {
+      "2000": 592,
+      "2010": 780,
+      "2020": 1016
+    },
+    "Nordeste": {
+      "2000": 1123,
+      "2010": 1323,
+      "2020": 772
+    },
+    "Norte": {
+      "2000": 165,
+      "2010": 403,
+      "2020": 559
+    },
+    "Sudeste": {
+      "2000": 60,
+      "2010": 221,
+      "2020": 173
+    },
+    "Sul": {
+      "2000": 29,
+      "2010": 76,
+      "2020": 127
+    }
+  },
+  "crescimento_por_decada": [
+    {
+      "regiao": "Centro-Oeste",
+      "decada": 2000,
+      "dias_quentes": 592,
+      "delta_dias": null,
+      "delta_pct": null
+    },
+    {
+      "regiao": "Centro-Oeste",
+      "decada": 2010,
+      "dias_quentes": 780,
+      "delta_dias": 188,
+      "delta_pct": 31.8
+    },
+    {
+      "regiao": "Centro-Oeste",
+      "decada": 2020,
+      "dias_quentes": 1016,
+      "delta_dias": 236,
+      "delta_pct": 30.3
+    },
+    {
+      "regiao": "Nordeste",
+      "decada": 2000,
+      "dias_quentes": 1123,
+      "delta_dias": null,
+      "delta_pct": null
+    },
+    {
+      "regiao": "Nordeste",
+      "decada": 2010,
+      "dias_quentes": 1323,
+      "delta_dias": 200,
+      "delta_pct": 17.8
+    },
+    {
+      "regiao": "Nordeste",
+      "decada": 2020,
+      "dias_quentes": 772,
+      "delta_dias": -551,
+      "delta_pct": -41.6
+    },
+    {
+      "regiao": "Norte",
+      "decada": 2000,
+      "dias_quentes": 165,
+      "delta_dias": null,
+      "delta_pct": null
+    },
+    {
+      "regiao": "Norte",
+      "decada": 2010,
+      "dias_quentes": 403,
+      "delta_dias": 238,
+      "delta_pct": 144.2
+    },
+    {
+      "regiao": "Norte",
+      "decada": 2020,
+      "dias_quentes": 559,
+      "delta_dias": 156,
+      "delta_pct": 38.7
+    },
+    {
+      "regiao": "Sudeste",
+      "decada": 2000,
+      "dias_quentes": 60,
+      "delta_dias": null,
+      "delta_pct": null
+    },
+    {
+      "regiao": "Sudeste",
+      "decada": 2010,
+      "dias_quentes": 221,
+      "delta_dias": 161,
+      "delta_pct": 268.3
+    },
+    {
+      "regiao": "Sudeste",
+      "decada": 2020,
+      "dias_quentes": 173,
+      "delta_dias": -48,
+      "delta_pct": -21.7
+    },
+    {
+      "regiao": "Sul",
+      "decada": 2000,
+      "dias_quentes": 29,
+      "delta_dias": null,
+      "delta_pct": null
+    },
+    {
+      "regiao": "Sul",
+      "decada": 2010,
+      "dias_quentes": 76,
+      "delta_dias": 47,
+      "delta_pct": 162.1
+    },
+    {
+      "regiao": "Sul",
+      "decada": 2020,
+      "dias_quentes": 127,
+      "delta_dias": 51,
+      "delta_pct": 67.1
+    }
+  ],
+  "maior_crescimento": {
+    "regiao": "Norte",
+    "decada": 2010,
+    "dias_quentes": 403,
+    "delta_dias": 238,
+    "delta_pct": 144.2
+  },
+  "precipitacao_media_por_regiao": {
+    "Centro-Oeste": 3.6,
+    "Nordeste": 3.32,
+    "Norte": 6.38,
+    "Sudeste": 3.47,
+    "Sul": 4.15
+  },
+  "rejeitos": {
+    "total_lido": 284910,
+    "aprovadas": 284910,
+    "rejeitadas": 0,
+    "por_motivo": {},
+    "datas_corrigidas_formato_heterogeneo": 0,
+    "regras": {
+      "tmax_range": [
+        -40.0,
+        55.0
+      ],
+      "precip_range": [
+        0.0,
+        400.0
+      ],
+      "dedupe": "por (cidade, data), mantendo a primeira",
+      "data": [
+        "ISO AAAA-MM-DD aceita",
+        "DD/MM/AAAA corrigida",
+        "demais rejeitadas"
+      ]
+    }
+  }
+}

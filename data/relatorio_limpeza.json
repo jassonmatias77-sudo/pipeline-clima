@@ -1,0 +1,23 @@
+{
+  "total_lido": 284910,
+  "aprovadas": 284910,
+  "rejeitadas": 0,
+  "por_motivo": {},
+  "datas_corrigidas_formato_heterogeneo": 0,
+  "regras": {
+    "tmax_range": [
+      -40.0,
+      55.0
+    ],
+    "precip_range": [
+      0.0,
+      400.0
+    ],
+    "dedupe": "por (cidade, data), mantendo a primeira",
+    "data": [
+      "ISO AAAA-MM-DD aceita",
+      "DD/MM/AAAA corrigida",
+      "demais rejeitadas"
+    ]
+  }
+}

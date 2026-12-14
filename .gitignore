@@ -1,0 +1,19 @@
+# Cache cru da coleta (dados baixados da fonte)
+data/raw/
+
+# Base diária completa (~12 MB): reproduzível com `python -m pipeline --construir`
+data/analise.csv
+
+# Temporário dos testes
+.pytest_tmp/
+data/logs/
+
+# PROVAS QUE FICAM NO REPOSITORIO (commitadas de proposito):
+# indicadores.json, relatorio_limpeza.json, regional.csv, mensal.csv, rejeitos.csv
+# e amostra de analise.csv em data/amostra/. Quem avalia o projeto ve os numeros
+# sem ter de rodar a coleta.
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
